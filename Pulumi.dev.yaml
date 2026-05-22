@@ -1,0 +1,7 @@
+encryptionsalt: v1:RwOjvBZT6kg=:v1:O2eUOiRZ52mu0ajQ:GKSTZotRpF7imlx5pVa8Hmf9h+H1wg==
+config:
+  azure-native:location: southeastasia
+spoke_vnets:
+  - name: trl-app
+    address_space: "10.4.0.0/16"
+    workload_subnet: "10.4.1.0/24"

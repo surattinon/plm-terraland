@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>&gt;_ sh Portfolio</title>
+    <style>
+        :root {
+            --bg-color: #0d1117;
+            --container-bg: #161b22;
+            --text-main: #c9d1d9;
+            --text-muted: #8b949e;
+            --accent: #58a6ff; /* Azure-inspired blue */
+            --accent-hover: #79c0ff;
+            --terminal-green: #3fb950;
+            --font-mono: 'Courier New', Courier, monospace;
+            --font-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+        }
+
+        body {
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            font-family: var(--font-sans);
+            line-height: 1.6;
+            margin: 0;
+            padding: 0;
+        }
+
+        header {
+            background-color: var(--container-bg);
+            padding: 1.5rem 2rem;
+            border-bottom: 1px solid #30363d;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-family: var(--font-mono);
+            font-size: 1.5rem;
+            font-weight: bold;
+            color: var(--terminal-green);
+        }
+
+        .logo span {
+            color: var(--text-main);
+        }
+
+        nav a {
+            color: var(--text-main);
+            text-decoration: none;
+            margin-left: 1.5rem;
+            font-size: 0.95rem;
+            transition: color 0.2s ease;
+        }
+
+        nav a:hover {
+            color: var(--accent);
+        }
+
+        main {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 4rem 2rem;
+        }
+
+        .hero {
+            margin-bottom: 4rem;
+        }
+
+        .hero h1 {
+            font-size: 3rem;
+            margin: 0 0 0.5rem 0;
+            color: #ffffff;
+        }
+
+        .hero h2 {
+            font-size: 1.5rem;
+            color: var(--accent);
+            font-weight: 400;
+            margin-top: 0;
+        }
+
+        .hero p {
+            font-size: 1.1rem;
+            color: var(--text-muted);
+            max-width: 600px;
+        }
+
+        section {
+            margin-bottom: 4rem;
+        }
+
+        h3 {
+            font-size: 1.8rem;
+            border-bottom: 1px solid #30363d;
+            padding-bottom: 0.5rem;
+            margin-bottom: 1.5rem;
+            color: #ffffff;
+        }
+
+        .skills-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 1.5rem;
+        }
+
+        .skill-card {
+            background-color: var(--container-bg);
+            padding: 1.5rem;
+            border-radius: 6px;
+            border: 1px solid #30363d;
+        }
+
+        .skill-card h4 {
+            margin-top: 0;
+            color: var(--accent);
+            font-family: var(--font-mono);
+        }
+
+        .projects-list {
+            display: flex;
+            flex-direction: column;
+            gap: 1.5rem;
+        }
+
+        .project-item {
+            background-color: var(--container-bg);
+            padding: 1.5rem;
+            border-radius: 6px;
+            border: 1px solid #30363d;
+            transition: transform 0.2s ease;
+        }
+
+        .project-item:hover {
+            transform: translateY(-2px);
+            border-color: var(--accent-hover);
+        }
+
+        .project-item h4 {
+            margin: 0 0 0.5rem 0;
+            font-size: 1.2rem;
+            color: #ffffff;
+        }
+
+        .project-item p {
+            margin: 0;
+            color: var(--text-muted);
+            font-size: 0.95rem;
+        }
+
+        .tags {
+            margin-top: 1rem;
+            display: flex;
+            gap: 0.5rem;
+            flex-wrap: wrap;
+        }
+
+        .tag {
+            background-color: rgba(88, 166, 255, 0.1);
+            color: var(--accent);
+            padding: 0.2rem 0.6rem;
+            border-radius: 2rem;
+            font-size: 0.8rem;
+            font-family: var(--font-mono);
+        }
+
+        footer {
+            text-align: center;
+            padding: 2rem;
+            color: var(--text-muted);
+            font-family: var(--font-mono);
+            font-size: 0.9rem;
+            border-top: 1px solid #30363d;
+            margin-top: 2rem;
+        }
+
+        a.contact-btn {
+            display: inline-block;
+            margin-top: 1.5rem;
+            padding: 0.6rem 1.5rem;
+            background-color: var(--accent);
+            color: var(--bg-color);
+            text-decoration: none;
+            font-weight: bold;
+            border-radius: 6px;
+            transition: background-color 0.2s;
+        }
+
+        a.contact-btn:hover {
+            background-color: var(--accent-hover);
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="logo">&gt;_ <span>sh Portfolio</span></div>
+        <nav>
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <h1>Surattinon Husen (Bus)</h1>
+            <h2>IT Infrastructure & Cloud Architect Intern</h2>
+            <p>Based in Bangkok, Thailand. I specialize in building, automating, and securing scalable infrastructure environments from bare-metal hypervisors to complex cloud deployments.</p>
+            <a href="https://github.com/nonzaint" class="contact-btn" target="_blank" rel="noopener noreferrer">View GitHub</a>
+        </section>
+
+        <section id="about">
+            <h3>About Me</h3>
+            <p>I am an IT undergraduate student passionate about DevOps, virtualization, and systems administration. Whether I'm configuring a Proxmox VE node, deploying containerized applications with Kubernetes, or managing infrastructure as code on Microsoft Azure, I enjoy solving complex networking and deployment challenges.</p>
+        </section>
+
+        <section id="skills">
+            <h3>Technical Arsenal</h3>
+            <div class="skills-grid">
+                <div class="skill-card">
+                    <h4>~/cloud-&-virtualization</h4>
+                    <p>Microsoft Azure, Proxmox VE, K3s / Kubernetes, Docker</p>
+                </div>
+                <div class="skill-card">
+                    <h4>~/infrastructure-as-code</h4>
+                    <p>Terraform, OpenTofu, Pulumi, GitOps</p>
+                </div>
+                <div class="skill-card">
+                    <h4>~/systems-&-network</h4>
+                    <p>Linux (Arch, Bazzite), MikroTik, ArubaOS, VLAN Segmentation</p>
+                </div>
+                <div class="skill-card">
+                    <h4>~/development-&-observability</h4>
+                    <p>Go, Next.js, Graylog Stack, OpenSearch</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="projects">
+            <h3>Recent Deployments</h3>
+            <div class="projects-list">
+                <div class="project-item">
+                    <h4>Azure Landing Zone</h4>
+                    <p>Collaborative implementation of an enterprise-scale Azure Landing Zone environment focusing on governance, networking, and security.</p>
+                    <div class="tags">
+                        <span class="tag">Azure</span>
+                        <span class="tag">IaC</span>
+                        <span class="tag">Cloud Architecture</span>
+                    </div>
+                </div>
+
+                <div class="project-item">
+                    <h4>K3s All-In-One Kubernetes Cluster</h4>
+                    <p>Designed and deployed a lightweight Kubernetes (K3s) cluster distributed across virtualized nodes on a bare-metal Proxmox hypervisor.</p>
+                    <div class="tags">
+                        <span class="tag">K3s</span>
+                        <span class="tag">Proxmox</span>
+                        <span class="tag">Docker</span>
+                    </div>
+                </div>
+
+                <div class="project-item">
+                    <h4>Centralized Log Management Stack</h4>
+                    <p>Implemented a highly available logging architecture utilizing Graylog, OpenSearch, and ntopng managed via Docker Compose on Nutanix.</p>
+                    <div class="tags">
+                        <span class="tag">Graylog</span>
+                        <span class="tag">OpenSearch</span>
+                        <span class="tag">Observability</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>echo "Designed by Surattinon Husen | Deployed on Azure Static Web Apps"</p>
+    </footer>
+
+</body>
+</html>
